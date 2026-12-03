@@ -1,6 +1,6 @@
 # What’s new in Chatslator v1.9.0
 
-Since v1.8.4, Chatslator has added a Translate button for your own chat messages, a customizable keyboard shortcut, and support for **Holodex**. Settings are easier to navigate, and live chat translation recovers more reliably when a chat reloads.
+Since v1.8.4, Chatslator has added a Translate button for your own chat messages, a customizable keyboard shortcut, and support for **![](holodex.svg)&nbsp;Holodex**. Settings are easier to navigate, and live chat translation recovers more reliably when a chat reloads.
 
 ![Chatslator demo showing how to translate a draft, hide the Translate button, and use a custom shortcut while the button is hidden](chatslator-draft-translation.gif)
 
@@ -26,5 +26,3 @@ Chatslator now translates incoming messages and your own drafts in YouTube live 
 
 - Chatslator reconnects automatically on YouTube, Twitch, and Kick when chat loads late or the site replaces it.
 - Pending translations are discarded if the chat or translation settings change. On Kick, draft translation also follows the active composer when you switch channels.
-
-[Read the full changelog](../../CHANGELOG.md)
