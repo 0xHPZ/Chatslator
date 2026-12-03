@@ -4,6 +4,29 @@ All notable changes to Chatslator will be documented in this file.
 
 ---
 
+## [1.9.0] - 2026-12-04
+
+### Added
+- Translate your draft on YouTube, Twitch, Kick, or Holodex with the Translate button by the emoji picker or with Alt+Enter. The translation replaces the draft so you can review it before sending.
+- Under Settings → Preferences → Translate before sending, you can hide the Translate button or record and save a different shortcut. The shortcut works with the button hidden.
+- The button and shortcut share 15 free draft translations each day. The quota resets at local midnight. Connect an eligible Patreon membership under Account in the Settings sidebar for unlimited draft translations.
+- The Account dialog shows your Patreon membership status, tier eligibility, and the time remaining before you can check your status again.
+- Chatslator translates incoming messages and drafts in YouTube live chats embedded on Holodex. Holodex can use its own language, appearance, and filter settings or share them with other platforms.
+
+### Changed
+- Settings groups controls under Translation, Appearance, Filters, and Preferences, with a layout that adapts to narrow windows.
+- Use the platform picker to edit one platform or select All platforms to apply the current platform's settings across sites.
+- The scrollable sidebar menu lets you change the interface language. Send feedback can open your email app or copy the feedback address.
+- The Changelog page loads the full release history from GitHub. The What's New dialog shows the highlights selected for each release.
+
+### Fixed
+- Live chat translation reconnects automatically on YouTube, Twitch, and Kick when chat loads late or the site replaces it.
+- Chatslator discards pending translations when the chat or translation settings change.
+- Draft translation on Kick follows the active chat box when you switch channels.
+- Reset follows the platform picker's scope and restores defaults for the selected platform or for all platforms.
+
+---
+
 ## [1.8.4] - 2026-10-17
 
 ### Added
