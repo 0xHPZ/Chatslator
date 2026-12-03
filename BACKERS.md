@@ -12,8 +12,6 @@ Thank you to everyone who has supported Chatslator! ❤️
 
 ## 🥇 Gold
 
-- Belinda Toderic
-
 ---
 
 ## 🥈 Silver
@@ -31,6 +29,7 @@ Thank you to everyone who has supported Chatslator! ❤️
 - Wilco V | bronze
 - Darren I | silver
 - Jarosław M | bronze
+- Belinda Toderic | gold
 
 ---
 
