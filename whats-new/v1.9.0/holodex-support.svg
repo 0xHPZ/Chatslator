@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="28" viewBox="0 0 208 28">
+    <title>Holodex support</title>
+    <style>
+        text { fill: #1f2328; }
+        @media (prefers-color-scheme: dark) { text { fill: #f0f3f6; } }
+    </style>
+    <svg x="0" y="3" width="24" height="23" viewBox="0 0 49.531 46.719">
+        <g transform="translate(-71.24 -130.01)">
+            <path fill="#f06292" d="m118.65 149.7a4.2333 4.2333 0 0 1 0 7.3324l-33.127 19.126a4.2333 4.2333 0 0 1-6.35-3.6662v-38.252a4.2333 4.2333 0 0 1 6.35-3.6662"/>
+            <path fill="#64b5f6" d="m110.72 149.68a4.2333 4.2333 0 0 1 0 7.3324l-33.127 19.126a4.2333 4.2333 0 0 1-6.35-3.6662v-38.252a4.2333 4.2333 0 0 1 6.35-3.6662"/>
+        </g>
+    </svg>
+    <text x="33" y="21" font-family="system-ui, 'Segoe UI', sans-serif" font-size="20" font-weight="650">Holodex support</text>
+</svg>
