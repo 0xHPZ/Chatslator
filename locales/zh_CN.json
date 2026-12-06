@@ -1,0 +1,223 @@
+{
+    "updates": {
+        "showMore": "显示更多",
+        "title": "Chatslator $1 的新功能",
+        "description": "Chatslator 已更新。以下是新内容。",
+        "settingTitle": "更新后显示“新功能”",
+        "settingDescription": "Chatslator 更新时打开一个包含版本说明的选项卡。",
+        "noNotes": "此版本没有可用的版本说明。"
+    },
+    "extensionDescription": "在 YouTube、Twitch 和 Kick 等热门直播平台上实时翻译聊天消息。",
+    "common": {
+        "search": "搜索",
+        "noResults": "未找到任何内容。",
+        "detectLanguage": "自动检测语言",
+        "from": "从",
+        "to": "到",
+        "close": "关闭",
+        "settings": "设置",
+        "supportDevelopment": "支持开发"
+    },
+    "popup": {
+        "tagline": "直播聊天翻译",
+        "statusOn": "已启用",
+        "statusOff": "已暂停",
+        "powerOn": "开启翻译",
+        "powerOff": "关闭翻译",
+        "support": "支持",
+        "tip": "提示",
+        "dismissNotification": "关闭通知",
+        "unsupportedTitle": "此页面不受支持",
+        "unsupportedBody": "Chatslator 支持 YouTube、Twitch 和 Kick。",
+        "supportCard": {
+            "title": "支持开发",
+            "body": "我在业余时间开发和维护这个项目。如果它对你有帮助，我将非常感谢你考虑通过小额捐赠支持它的持续开发。",
+            "paypal": "通过 PayPal 捐赠",
+            "kofi": "给我买杯咖啡"
+        }
+    },
+    "nav": {
+        "pageTitle": "Chatslator - 扩展设置",
+        "section": "设置",
+        "tagline": "直播聊天翻译器",
+        "settings": "设置",
+        "settingsHint": "每个平台的所有设置",
+        "supporters": "支持者",
+        "supportersHint": "背后的支持者",
+        "troubleshooting": "故障排查",
+        "troubleshootingHint": "常见问题与解决方法",
+        "changelog": "更新日志",
+        "changelogHint": "新内容",
+        "extensions": "更多扩展",
+        "extensionsHint": "来自同一位开发者",
+        "feedback": "发送反馈",
+        "copyEmail": "复制邮箱地址",
+        "madeWith": "在菲律宾用 ❤️ 制作"
+    },
+    "settings": {
+        "otherPreferences": "其他偏好",
+        "eyebrow": "设置",
+        "title": "Chatslator 设置",
+        "description": "扩展的所有功能，集中在一处。可以在所有平台使用同一套配置，也可以分别自定义 YouTube、Twitch 和 Kick。",
+        "interface": {
+            "title": "界面语言",
+            "description": "Chatslator 自身界面的语言。聊天内容翻译成什么语言在下方设置。",
+            "label": "语言",
+            "auto": "跟随浏览器语言",
+            "autoHint": "你的浏览器语言设置为 $1。",
+            "contributeHint": "缺少你的语言，或者发现翻译有误？",
+            "contribute": "帮助翻译"
+        },
+        "sync": {
+            "title": "跨平台同步设置",
+            "on": "YouTube、Twitch 和 Kick 共享同一套配置。",
+            "off": "每个平台单独配置。开启后会将 $1 的设置复制到另外两个平台。"
+        },
+        "platformOn": "翻译已开启",
+        "platformOff": "翻译已关闭",
+        "translation": {
+            "title": "翻译",
+            "descriptionAll": "Chatslator 在每个平台上的行为。",
+            "descriptionOne": "Chatslator 在 $1 上的行为。"
+        },
+        "enable": {
+            "title": "翻译 $1 的聊天",
+            "on": "收到的消息会即时翻译。",
+            "off": "Chatslator 在此网站上不干预。"
+        },
+        "languages": "语言",
+        "excludedLanguages": {
+            "requiresDetection": "要使用排除语言，请将 $1 设置为 $2。当你选择特定的源语言时，Google 不会报告消息的检测语言，因此 Chatslator 无法检查你的排除列表。",
+            "label": "排除的语言",
+            "add": "添加语言…",
+            "description": "Google 识别为这些语言的消息将保持原文。",
+            "note": "语言检测完全由 Google 处理；Chatslator 无法直接控制结果。短句和单个单词可能被误判，因此部分被排除的消息仍可能被翻译。",
+            "remove": "从排除语言中移除 $1"
+        },
+        "wordExclusions": {
+            "title": "词语排除",
+            "description": "跳过包含你不想翻译的名称、表情、术语或短语的消息。",
+            "blocklist": {
+                "label": "词语和短语",
+                "description": "每行一个条目。匹配完整的词语或短语，不区分大小写。对大多数人来说这是最简单的选项。",
+                "example": "Nice\nKappa\nmy channel name"
+            },
+            "regex": {
+                "label": "正则表达式（高级）",
+                "description": "每行一个 JavaScript 正则表达式。使用 /pattern/flags 来设置选项，例如不区分大小写的匹配。",
+                "example": "\\b(?:Kappa|PogChamp|KEKW)\\b",
+                "help": "示例：\\b(?:Kappa|PogChamp|KEKW)\\b 可保留常见的聊天表情。空行会被忽略。"
+            }
+        },
+        "sourceTooltip": {
+            "title": "悬停时显示检测到的语言",
+            "on": "悬停翻译内容时会显示其源语言。",
+            "off": "翻译内容不显示悬停提示。"
+        },
+        "display": {
+            "title": "显示模式",
+            "description": "翻译相对于原始消息的显示位置。",
+            "suffix": "后缀",
+            "suffixHint": "在消息之后",
+            "prefix": "前缀",
+            "prefixHint": "在消息之前",
+            "replace": "替换",
+            "replaceHint": "替代原文",
+            "sampleOriginal": "Hola",
+            "sampleTranslated": "你好"
+        },
+        "color": {
+            "title": "翻译颜色",
+            "description": "应用于每条消息的翻译部分。",
+            "picker": "打开颜色选择器",
+            "hex": "十六进制颜色值",
+            "presets": "预设",
+            "azure": "天蓝",
+            "iris": "鸢尾紫",
+            "mint": "薄荷绿",
+            "amber": "琥珀",
+            "rose": "玫瑰红",
+            "fog": "雾灰"
+        },
+        "autosave": "更改会自动保存并应用于新的聊天消息。",
+        "resetAll": "重置全部",
+        "resetOne": "重置 $1",
+        "resetAllToast": "所有平台已重置为默认设置",
+        "resetOneToast": "$1 已重置"
+    },
+    "changelog": {
+        "eyebrow": "版本历史",
+        "title": "更新日志",
+        "description": "Chatslator 的每个版本，最新版本在最前面。从仓库实时获取，因此你可以在扩展商店发布之前看到最新版本。",
+        "loading": "正在加载更新日志…",
+        "error": "无法获取更新日志。请检查网络连接并重新加载。",
+        "installed": "已安装",
+        "latest": "最新",
+        "updatePending": "等待更新",
+        "updatePendingHint": "商店批准新版本后，你的浏览器会自动安装更新。感谢你的耐心等待！",
+        "groups": {
+            "added": "新增",
+            "fixed": "修复",
+            "improved": "改进",
+            "notes": "说明",
+            "misc": "其他",
+            "changed": "变更",
+            "removed": "移除"
+        }
+    },
+    "extensions": {
+        "eyebrow": "来自同一位开发者",
+        "title": "更多扩展",
+        "description": "我开发的另外几个作品。每个都解决一个小问题，和 Chatslator 一样。",
+        "linkLabel": "$1：$2",
+        "chromeStore": "Chrome 网上应用店",
+        "firefoxStore": "Firefox 附加组件",
+        "website": "访问网站",
+        "subdeck": {
+            "tagline": "将你的 YouTube 订阅整理到文件夹中，并在自定义信息流或多列面板中浏览他们的上传内容。"
+        }
+    },
+    "supporters": {
+        "eyebrow": "感谢榜",
+        "title": "支持者",
+        "description": "Chatslator 免费，由一人开发。下面这些人为其持续开发提供资金支持，让项目得以延续。感谢你的支持。",
+        "loading": "正在加载支持者…",
+        "error": "无法获取支持者列表。请检查网络连接并重新加载。",
+        "tiers": {
+            "diamond": "钻石",
+            "gold": "黄金",
+            "silver": "白银",
+            "bronze": "青铜",
+            "past": "往期支持者"
+        },
+        "tierOpen": "此档位开放，可能就是你。",
+        "noPast": "暂无往期支持者。",
+        "formerSupporter": "前 $1 支持者",
+        "emptyTitle": "成为第一位支持者",
+        "emptyBody": "你的名字可以出现在这里。支持能让扩展保持更新、服务器持续响应。",
+        "ctaTitle": "想在这里上榜吗？",
+        "ctaNone": "每一份贡献都会直接投入到开发中。",
+        "ctaJoin": {
+            "1": "加入 1 位支持者，让 Chatslator 对所有人保持免费。",
+            "n": "加入 $1 位支持者，让 Chatslator 对所有人保持免费。"
+        }
+    },
+    "troubleshooting": {
+        "eyebrow": "帮助中心",
+        "title": "故障排查",
+        "description": "针对人们最常见问题的解答，从仓库实时获取。如果你的问题不在这里，请联系我们，我们会添加。",
+        "loading": "正在加载故障排查指南…",
+        "error": "无法获取故障排查指南。请检查网络连接并重新加载。"
+    },
+    "support": {
+        "title": "支持 Chatslator",
+        "body": "感谢使用 Chatslator。如果它让你的直播更容易跟上，请考虑支持它的持续开发，帮助项目继续发展。",
+        "paypal": "PayPal",
+        "paypalNote": "一次性捐赠",
+        "kofi": "Ko-fi",
+        "kofiNote": "一次性或每月"
+    },
+    "content": {
+        "translatedFrom": "翻译自 $1"
+    }
+}
