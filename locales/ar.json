@@ -7,7 +7,7 @@
         "settingDescription": "فتح علامة تبويب بملاحظات الإصدار عند تحديث Chatslator.",
         "noNotes": "لا توجد ملاحظات إصدار متاحة لهذا الإصدار."
     },
-    "extensionDescription": "ترجمة فورية لرسائل الدردشة المباشرة على منصات البث الشهيرة مثل YouTube وTwitch وKick.",
+    "extensionDescription": "ترجمة فورية لرسائل الدردشة المباشرة على منصات البث الشهيرة مثل YouTube وTwitch وKick وHolodex.",
     "common": {
         "search": "بحث",
         "noResults": "لم يتم العثور على نتائج.",
@@ -28,7 +28,7 @@
         "tip": "دعم مالي",
         "dismissNotification": "تجاهل الإشعار",
         "unsupportedTitle": "هذه الصفحة غير مدعومة",
-        "unsupportedBody": "تعمل إضافة Chatslator على YouTube وTwitch وKick.",
+        "unsupportedBody": "تعمل إضافة Chatslator على YouTube وTwitch وKick وHolodex.",
         "supportCard": {
             "title": "ادعم تطوير الإضافة",
             "body": "أقوم بتطوير هذه الإضافة وصيانتها في وقت فراغي. إذا كانت مفيدة لك، سأكون ممتناً لو فكرت في دعم استمرار تطويرها بمساهمة بسيطة.",
@@ -52,30 +52,88 @@
         "extensionsHint": "من نفس المطور",
         "feedback": "إرسال ملاحظات",
         "copyEmail": "نسخ البريد الإلكتروني",
-        "madeWith": "صُنع بحب ❤️ في الفلبين"
+        "madeWith": "صُنع بحب ❤️ في الفلبين",
+        "emailCopied": "تم نسخ عنوان البريد الإلكتروني",
+        "copyEmailFailed": "تعذّر نسخ عنوان البريد الإلكتروني",
+        "account": "الحساب",
+        "accountComingSoon": "قريبًا"
+    },
+    "account": {
+        "title": "حساب Patreon",
+        "description": "ترجم رسائلك في الدردشة إلى لغة أخرى قبل إرسالها.",
+        "provider": "Patreon",
+        "loading": "جارٍ تحميل حالة الاشتراك…",
+        "signedOut": "حساب Patreon غير مرتبط",
+        "active": "ترجمة غير محدودة لرسائلك",
+        "patreonMember": "عضو في Patreon",
+        "inactive": "لا يوجد اشتراك نشط",
+        "wrongTier": "فئة الاشتراك هذه لا تشمل Chatslator",
+        "unlockHint": "اشترك في فئة تشمل Chatslator، ثم حدّث حالة اشتراكك أدناه.",
+        "connect": "تسجيل الدخول عبر Patreon",
+        "connecting": "جارٍ الربط…",
+        "verify": "تحديث الحالة",
+        "verifyCooldown": "التحديث بعد $1 ث",
+        "checking": "جارٍ التحقّق…",
+        "checkResult": {
+            "active": "اشتراكك نشط. يمكنك ترجمة رسائلك في الدردشة قبل إرسالها.",
+            "inactive": "لم نعثر على اشتراك نشط. إذا اشتركت للتو، فانتظر دقيقة ثم حاول مرة أخرى.",
+            "wrongTier": "فئة اشتراكك على Patreon لا تشمل Chatslator. إذا غيّرت الفئة للتو، فانتظر دقيقة ثم حاول مرة أخرى.",
+            "signedOut": "حساب Patreon غير مرتبط. أعد ربطه للتحقّق من اشتراكك."
+        },
+        "disconnect": "إلغاء الربط",
+        "viewTiers": "عرض فئات اشتراك Patreon",
+        "unconfigured": "تسجيل الدخول عبر Patreon غير متاح في هذا الإصدار.",
+        "oauth": "لم يكتمل تسجيل الدخول عبر Patreon. حاول مرة أخرى.",
+        "unavailable": "تعذّر الاتصال بـ Patreon أو تحديث حسابك. حاول مرة أخرى.",
+        "verifyFailed": "تعذّر تحديث اشتراكك. تظهر الحالة المحفوظة أعلاه."
     },
     "settings": {
+        "categories": {
+            "label": "فئات الإعدادات",
+            "appearance": "المظهر",
+            "filters": "عوامل التصفية",
+            "preferences": "التفضيلات"
+        },
+        "scope": {
+            "label": "تعديل إعدادات",
+            "all": "جميع المنصات",
+            "copy": "يؤدي اختيار «جميع المنصات» إلى نسخ إعدادات $1 إلى جميع المنصات الأخرى."
+        },
         "otherPreferences": "تفضيلات أخرى",
+        "draft": {
+            "title": "الترجمة قبل الإرسال",
+            "description": "ترجم رسائلك في الدردشة على YouTube وTwitch وKick وHolodex.",
+            "allowance": "لديك $1 استخدامًا مجانيًا يوميًا للزر والاختصار معًا. يمكن لأصحاب اشتراكات Patreon المؤهلة استخدامهما بلا حد.",
+            "button": "إظهار زر الترجمة",
+            "buttonDescription": "يمكن استخدام اختصار لوحة المفاتيح عند إخفاء الأيقونة.",
+            "shortcut": "اختصار الترجمة",
+            "changeAction": "تغيير",
+            "changeShortcut": "تغيير اختصار الترجمة ($1)",
+            "recordShortcut": "اضغط على الاختصار الجديد",
+            "shortcutHelp": "استخدم Ctrl أو Alt أو Meta مع حرف أو رقم أو Enter أو المسافة أو مفتاح وظيفي. اضغط على Esc للإلغاء.",
+            "invalidShortcut": "لا يمكن استخدام تركيبة المفاتيح هذه. جرّب تركيبة أخرى.",
+            "saveShortcut": "حفظ الاختصار",
+            "cancelEdit": "إلغاء",
+            "resetShortcut": "إعادة تعيين الاختصار إلى $1"
+        },
         "eyebrow": "الإعدادات",
         "title": "إعدادات Chatslator",
-        "description": "كل ما تفعله الإضافة في مكان واحد. يمكنك الاحتفاظ بنفس الإعدادات لجميع المنصات، أو تخصيص كل من YouTube وTwitch وKick بشكل مستقل.",
+        "description": "خصّص ترجمة الدردشة على YouTube وTwitch وKick وHolodex.",
         "interface": {
-            "title": "لغة الواجهة",
-            "description": "لغة قوائم وشاشات Chatslator. يتم تحديد اللغة التي تُترجم إليها الدردشة بالأسفل.",
-            "label": "اللغة",
+            "title": "اللغة",
             "auto": "مطابقة لغة المتصفح",
-            "autoHint": "لغة متصفحك مضبوطة على $1.",
-            "contributeHint": "هل لغتك غير موجودة، أو وجدت خطأً في الترجمة؟",
             "contribute": "المساهمة في الترجمة"
         },
         "sync": {
             "title": "مزامنة الإعدادات عبر المنصات",
-            "on": "تشترك YouTube وTwitch وKick في نفس الإعدادات.",
-            "off": "يتم ضبط كل منصة بشكل منفصل. تفعيل هذا الخيار سينسخ إعدادات $1 إلى المنصتين الأخريين."
+            "on": "تشترك جميع المنصات في الإعدادات نفسها.",
+            "off": "يتم ضبط كل منصة بشكل منفصل. يؤدي تفعيل هذا الخيار إلى نسخ إعدادات $1 إلى جميع المنصات الأخرى."
         },
         "platformOn": "الترجمة مفعّلة",
         "platformOff": "الترجمة متوقفة",
         "translation": {
+            "target": "ترجمة الدردشة إلى",
+            "source": "لغة المصدر",
             "title": "الترجمة",
             "descriptionAll": "ما تفعله إضافة Chatslator على جميع المنصات.",
             "descriptionOne": "ما تفعله إضافة Chatslator على $1."
@@ -218,6 +276,11 @@
         "kofiNote": "دعم لمرة واحدة أو شهري"
     },
     "content": {
-        "translatedFrom": "مترجم من $1"
+        "translateDraftRemaining": "مرات الاستخدام المجانية المتبقية اليوم ($1 من $2)",
+        "translateDraftLimitReached": "لقد استخدمت جميع الترجمات المجانية لرسائلك اليوم، وعددها $1. يتجدد رصيدك عند منتصف الليل بالتوقيت المحلي.",
+        "translateDraftLimitAction": "افتح حساب Chatslator.",
+        "translatedFrom": "مترجم من $1",
+        "translateDraft": "ترجم رسالتك",
+        "translateDraftShortcut": "Chatslator · ترجم رسالتك ($1)\nيمكنك إخفاء هذا الزر من قسم التفضيلات في الإعدادات."
     }
 }

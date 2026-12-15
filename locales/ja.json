@@ -7,7 +7,7 @@
         "settingDescription": "Chatslatorの更新時にリリースノートのタブを開きます。",
         "noNotes": "このバージョンのリリースノートはありません。"
     },
-    "extensionDescription": "YouTube、Twitch、Kickなどの人気ストリーミングプラットフォームで、ライブチャットのメッセージをリアルタイムに翻訳します。",
+    "extensionDescription": "YouTube、Twitch、Kick、Holodexなどの人気ストリーミングプラットフォームで、ライブチャットのメッセージをリアルタイムに翻訳します。",
     "common": {
         "search": "検索",
         "noResults": "項目が見つかりません。",
@@ -28,7 +28,7 @@
         "tip": "投げ銭",
         "dismissNotification": "通知を閉じる",
         "unsupportedTitle": "このページはサポートされていません",
-        "unsupportedBody": "ChatslatorはYouTube、Twitch、Kickで動作します。",
+        "unsupportedBody": "ChatslatorはYouTube、Twitch、Kick、Holodexで動作します。",
         "supportCard": {
             "title": "開発を支援する",
             "body": "空いた時間に開発・メンテナンスをしています。もしお役に立てているなら、今後も開発を続けられるよう、少額のご支援をご検討いただけると嬉しいです。",
@@ -44,36 +44,96 @@
         "settingsHint": "プラットフォームごとの設定",
         "supporters": "支援者",
         "supportersHint": "この活動を支える人々",
+        "troubleshooting": "トラブルシューティング",
+        "troubleshootingHint": "よくある問題と対処法",
         "changelog": "変更履歴",
         "changelogHint": "新着情報",
         "extensions": "他の拡張機能",
         "extensionsHint": "同じ開発者から",
         "feedback": "フィードバックを送る",
         "copyEmail": "メールアドレスをコピー",
-        "madeWith": "フィリピンから❤️を込めて"
+        "madeWith": "フィリピンから❤️を込めて",
+        "emailCopied": "メールアドレスをコピーしました",
+        "copyEmailFailed": "メールアドレスをコピーできませんでした",
+        "account": "アカウント",
+        "accountComingSoon": "近日公開"
+    },
+    "account": {
+        "title": "Patreonアカウント",
+        "description": "自分のチャットメッセージを送信前に別の言語へ翻訳できます。",
+        "provider": "Patreon",
+        "loading": "メンバーシップ情報を読み込み中…",
+        "signedOut": "Patreonとの連携が解除されています",
+        "active": "自分のメッセージを翻訳（回数制限なし）",
+        "patreonMember": "Patreonメンバー",
+        "inactive": "有効なメンバーシップがありません",
+        "wrongTier": "現在のプランではChatslatorを利用できません",
+        "unlockHint": "Chatslatorを利用できるプランに加入し、下のボタンで状態を更新してください。",
+        "connect": "Patreonでログイン",
+        "connecting": "接続中…",
+        "verify": "状態を更新",
+        "verifyCooldown": "あと$1秒で更新できます",
+        "checking": "確認中…",
+        "checkResult": {
+            "active": "メンバーシップは有効です。チャットメッセージを送信前に翻訳できます。",
+            "inactive": "有効なメンバーシップが見つかりませんでした。Patreonで支援を始めたばかりの場合は、1分ほど待ってからもう一度お試しください。",
+            "wrongTier": "現在のPatreonのプランではChatslatorを利用できません。プランを変更したばかりの場合は、1分ほど待ってからもう一度お試しください。",
+            "signedOut": "Patreonとの連携が解除されています。メンバーシップを確認するには、もう一度連携してください。"
+        },
+        "disconnect": "連携を解除",
+        "viewTiers": "Patreonのプランを見る",
+        "unconfigured": "このビルドではPatreonでログインできません。",
+        "oauth": "Patreonでのログインが完了しませんでした。もう一度お試しください。",
+        "unavailable": "Patreonに接続できないか、アカウントを更新できませんでした。もう一度お試しください。",
+        "verifyFailed": "メンバーシップ情報を更新できませんでした。上には最後に保存された状態が表示されています。"
     },
     "settings": {
+        "categories": {
+            "label": "設定カテゴリ",
+            "appearance": "外観",
+            "filters": "フィルター",
+            "preferences": "環境設定"
+        },
+        "scope": {
+            "label": "設定の対象",
+            "all": "すべてのプラットフォーム",
+            "copy": "「すべてのプラットフォーム」を選択すると、$1 の設定が他のすべてのプラットフォームにコピーされます。"
+        },
         "otherPreferences": "その他の設定",
+        "draft": {
+            "title": "送信前に翻訳",
+            "description": "YouTube、Twitch、Kick、Holodexで自分のチャットメッセージを翻訳できます。",
+            "allowance": "ボタンとショートカットを合わせて、1日$1回まで無料で使えます。対象のPatreonプランに加入している場合は、回数制限なしで使えます。",
+            "button": "翻訳ボタンを表示",
+            "buttonDescription": "アイコンを非表示にしてもショートカットは使えます。",
+            "shortcut": "翻訳ショートカット",
+            "changeAction": "変更",
+            "changeShortcut": "翻訳ショートカットを変更（$1）",
+            "recordShortcut": "新しいショートカットを押してください",
+            "shortcutHelp": "Ctrl、Alt、Meta のいずれかと、文字、数字、Enter、Space、またはファンクションキーを組み合わせてください。Esc キーでキャンセルできます。",
+            "invalidShortcut": "このキーの組み合わせは使えません。別の組み合わせを試してください。",
+            "saveShortcut": "ショートカットを保存",
+            "cancelEdit": "キャンセル",
+            "resetShortcut": "ショートカットを $1 に戻す"
+        },
         "eyebrow": "設定",
         "title": "Chatslatorの設定",
-        "description": "拡張機能のすべての設定をここで管理できます。すべてのプラットフォームで同じ設定を使うことも、YouTube、Twitch、Kickごとに個別に設定することもできます。",
+        "description": "YouTube、Twitch、Kick、Holodexのチャット翻訳をカスタマイズ。",
         "interface": {
-            "title": "インターフェース言語",
-            "description": "Chatslatorの画面で使用する言語です。チャットの翻訳先言語は以下で設定します。",
-            "label": "言語",
+            "title": "言語",
             "auto": "ブラウザの言語に合わせる",
-            "autoHint": "ブラウザは$1に設定されています。",
-            "contributeHint": "あなたの言語がない、または翻訳ミスを見つけましたか？",
             "contribute": "翻訳に協力する"
         },
         "sync": {
             "title": "プラットフォーム間で設定を同期",
-            "on": "YouTube、Twitch、Kickで1つの設定を共有します。",
-            "off": "各プラットフォームを個別に設定します。これをオンにすると、$1の設定が他の2つにもコピーされます。"
+            "on": "すべてのプラットフォームで同じ設定を使用します。",
+            "off": "各プラットフォームを個別に設定します。これをオンにすると、$1 の設定が他のすべてのプラットフォームにコピーされます。"
         },
         "platformOn": "翻訳オン",
         "platformOff": "翻訳オフ",
         "translation": {
+            "target": "チャットの翻訳先",
+            "source": "原文の言語",
             "title": "翻訳",
             "descriptionAll": "すべてのプラットフォームでChatslatorが行う動作を設定します。",
             "descriptionOne": "$1でChatslatorが行う動作を設定します。"
@@ -200,6 +260,13 @@
             "n": "Chatslatorをみんなが無料で使えるよう支えている$1人に加わりましょう。"
         }
     },
+    "troubleshooting": {
+        "eyebrow": "ヘルプセンター",
+        "title": "トラブルシューティング",
+        "description": "よくある問題の対処法をリポジトリから直接取得して表示しています。お困りの問題が見つからない場合は、お問い合わせください。ガイドに追加します。",
+        "loading": "トラブルシューティングガイドを読み込み中…",
+        "error": "トラブルシューティングガイドを読み込めませんでした。ネット接続を確認し、ページを再読み込みしてください。"
+    },
     "support": {
         "title": "Chatslatorを支援する",
         "body": "Chatslatorをご利用いただきありがとうございます。配信をより楽しみやすくするお役に立てているなら、継続的な開発を支援し、このプロジェクトを存続させるためにご協力をご検討ください。",
@@ -209,6 +276,11 @@
         "kofiNote": "1回または毎月"
     },
     "content": {
-        "translatedFrom": "$1から翻訳"
+        "translatedFrom": "$1から翻訳",
+        "translateDraft": "メッセージを翻訳",
+        "translateDraftRemaining": "本日の無料利用はあと$1回（全$2回）",
+        "translateDraftLimitReached": "自分のメッセージの無料翻訳が本日の上限（$1回）に達しました。無料枠は現地時間の午前0時にリセットされます。",
+        "translateDraftLimitAction": "Chatslatorのアカウント画面を開きます。",
+        "translateDraftShortcut": "Chatslator · メッセージを翻訳（$1）\nこのボタンは「設定」→「環境設定」で非表示にできます。"
     }
 }

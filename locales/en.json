@@ -5,9 +5,10 @@
         "description": "Chatslator has been updated. Here's what's new.",
         "settingTitle": "Show What's new after updates",
         "settingDescription": "Open a tab with release notes when Chatslator updates.",
+        "loading": "Loading release notes…",
         "noNotes": "No release notes are available for this version."
     },
-    "extensionDescription": "Translates live chat messages in real-time on popular streaming platforms like YouTube, Twitch, and Kick.",
+    "extensionDescription": "Translates live chat messages in real-time on popular streaming platforms like YouTube, Twitch, Kick, and Holodex.",
     "common": {
         "search": "Search",
         "noResults": "No items found.",
@@ -28,7 +29,7 @@
         "tip": "Tip",
         "dismissNotification": "Dismiss notification",
         "unsupportedTitle": "This page isn’t supported",
-        "unsupportedBody": "Chatslator works on YouTube, Twitch and Kick.",
+        "unsupportedBody": "Chatslator works on YouTube, Twitch, Kick, and Holodex.",
         "supportCard": {
             "title": "Support the development",
             "body": "I develop and maintain this in my spare time. If it's been helpful, I'd be grateful if you'd consider supporting its continued development with a small contribution.",
@@ -52,30 +53,88 @@
         "extensionsHint": "From the same developer",
         "feedback": "Send feedback",
         "copyEmail": "Copy email address",
-        "madeWith": "Made with ❤️ in the Philippines"
+        "madeWith": "Made with ❤️ in the Philippines",
+        "emailCopied": "Email address copied",
+        "copyEmailFailed": "Couldn’t copy the email address",
+        "account": "Account",
+        "accountComingSoon": "Coming soon"
+    },
+    "account": {
+        "title": "Patreon Account",
+        "description": "Translate your own chat messages into another language before sending them.",
+        "provider": "Patreon",
+        "loading": "Loading membership…",
+        "signedOut": "Patreon disconnected",
+        "active": "Unlimited translations for your messages",
+        "patreonMember": "Patreon member",
+        "inactive": "No active membership",
+        "wrongTier": "This tier doesn’t include Chatslator",
+        "unlockHint": "Join a tier that includes Chatslator, then refresh your status below.",
+        "connect": "Log in with Patreon",
+        "connecting": "Connecting…",
+        "verify": "Refresh status",
+        "verifyCooldown": "Refresh in $1s",
+        "checking": "Checking…",
+        "checkResult": {
+            "active": "Your membership is active. You can translate your chat messages before sending them.",
+            "inactive": "No active membership found. If you just pledged, give it a minute and try again.",
+            "wrongTier": "Your Patreon tier doesn’t include Chatslator. If you just switched tiers, give it a minute and try again.",
+            "signedOut": "Patreon is disconnected. Reconnect to check your membership."
+        },
+        "disconnect": "Disconnect",
+        "viewTiers": "View Patreon tiers",
+        "unconfigured": "Patreon sign-in is unavailable in this build.",
+        "oauth": "Patreon sign-in didn’t complete. Try again.",
+        "unavailable": "Couldn’t reach Patreon or update your account. Try again.",
+        "verifyFailed": "Couldn’t refresh your membership. The saved status is shown above."
     },
     "settings": {
+        "categories": {
+            "label": "Settings categories",
+            "appearance": "Appearance",
+            "filters": "Filters",
+            "preferences": "Preferences"
+        },
+        "scope": {
+            "label": "Editing settings for",
+            "all": "All platforms",
+            "copy": "Selecting All platforms copies $1’s settings to every other platform."
+        },
         "otherPreferences": "Other preferences",
+        "draft": {
+            "title": "Translate before sending",
+            "description": "Translate your own chat messages on YouTube, Twitch, Kick, and Holodex.",
+            "allowance": "The button and shortcut share $1 free uses a day. Eligible Patreon members get unlimited use.",
+            "button": "Show Translate button",
+            "buttonDescription": "The keyboard shortcut works with the icon hidden.",
+            "shortcut": "Translate shortcut",
+            "changeAction": "Change",
+            "changeShortcut": "Change Translate shortcut ($1)",
+            "recordShortcut": "Press a new shortcut",
+            "shortcutHelp": "Use Ctrl, Alt, or Meta with a letter, number, Enter, Space, or a function key. Press Esc to cancel.",
+            "invalidShortcut": "That key combination can’t be used. Try another.",
+            "saveShortcut": "Save shortcut",
+            "cancelEdit": "Cancel",
+            "resetShortcut": "Reset shortcut to $1"
+        },
         "eyebrow": "Settings",
         "title": "Chatslator settings",
-        "description": "Everything the extension does, in one place. Keep the same configuration across every platform, or customize YouTube, Twitch, and Kick independently.",
+        "description": "Customize chat translation for YouTube, Twitch, Kick, and Holodex.",
         "interface": {
-            "title": "Interface language",
-            "description": "The language of Chatslator’s own screens. What chat gets translated into is set below.",
-            "label": "Language",
+            "title": "Language",
             "auto": "Match browser language",
-            "autoHint": "Your browser is set to $1.",
-            "contributeHint": "Missing your language, or found a mistake in one?",
             "contribute": "Help translate"
         },
         "sync": {
             "title": "Sync settings across platforms",
-            "on": "YouTube, Twitch and Kick share one configuration.",
-            "off": "Each platform is configured separately. Turning this on copies $1’s settings to the other two."
+            "on": "All platforms share one configuration.",
+            "off": "Each platform is configured separately. Turning this on copies $1’s settings to every other platform."
         },
         "platformOn": "Translation on",
         "platformOff": "Translation off",
         "translation": {
+            "target": "Translate chat into",
+            "source": "Source language",
             "title": "Translation",
             "descriptionAll": "What Chatslator does on every platform.",
             "descriptionOne": "What Chatslator does on $1."
@@ -218,6 +277,11 @@
         "kofiNote": "One-off or monthly"
     },
     "content": {
-        "translatedFrom": "Translated from $1"
+        "translatedFrom": "Translated from $1",
+        "translateDraft": "Translate your message",
+        "translateDraftRemaining": "Free uses left today ($1 of $2)",
+        "translateDraftLimitReached": "You’ve used all $1 free translations for your own messages today. Your free uses reset at local midnight.",
+        "translateDraftLimitAction": "Open Chatslator Account.",
+        "translateDraftShortcut": "Chatslator · Translate your message ($1)\nHide this button in Settings → Preferences."
     }
 }

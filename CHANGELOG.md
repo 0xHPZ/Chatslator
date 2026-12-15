@@ -4,6 +4,13 @@ All notable changes to Chatslator will be documented in this file.
 
 ---
 
+## [1.9.1] - 2026-12-16
+
+### Added
+- Simplified Chinese (简体中文) interface translation. Thanks to baixiongnull for contributing it!
+
+---
+
 ## [1.9.0] - 2026-12-04
 
 ### Added

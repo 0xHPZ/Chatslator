@@ -7,7 +7,7 @@
         "settingDescription": "Magbukas ng tab na may mga tala kapag na-update ang Chatslator.",
         "noNotes": "Walang mga tala para sa bersyong ito."
     },
-    "extensionDescription": "Nagsasalin ng mga live chat message nang real-time sa mga sikat na streaming platform tulad ng YouTube, Twitch, at Kick.",
+    "extensionDescription": "Nagsasalin ng mga live chat message nang real-time sa mga sikat na streaming platform tulad ng YouTube, Twitch, Kick, at Holodex.",
     "common": {
         "search": "Maghanap",
         "noResults": "Walang nahanap na item.",
@@ -28,7 +28,7 @@
         "tip": "Tip",
         "dismissNotification": "I-dismiss ang notification",
         "unsupportedTitle": "Hindi suportado ang page na ito",
-        "unsupportedBody": "Gumagana ang Chatslator sa YouTube, Twitch, at Kick.",
+        "unsupportedBody": "Gumagana ang Chatslator sa YouTube, Twitch, Kick, at Holodex.",
         "supportCard": {
             "title": "Suportahan ang development",
             "body": "Dinedevelop at minemaintain ko ito sa aking libreng oras. Kung nakatulong ito sa iyo, ikatutuwa ko kung magsasaalang-alang kang magbigay ng maliit na suporta upang maipagpatuloy ko ang pag-develop nito.",
@@ -44,36 +44,96 @@
         "settingsHint": "Lahat, bawat platform",
         "supporters": "Mga Tagasuporta",
         "supportersHint": "Ang mga taong nasa likod nito",
+        "troubleshooting": "Pag-aayos ng problema",
+        "troubleshootingHint": "Mga karaniwang problema at solusyon",
         "changelog": "Changelog",
         "changelogHint": "Ano ang bago",
         "extensions": "Iba pang extension",
         "extensionsHint": "Mula sa parehong developer",
         "feedback": "Magpadala ng feedback",
         "copyEmail": "Kopyahin ang email address",
-        "madeWith": "Ginawa nang may ❤️ sa Pilipinas"
+        "madeWith": "Ginawa nang may ❤️ sa Pilipinas",
+        "emailCopied": "Nakopya ang email address",
+        "copyEmailFailed": "Hindi nakopya ang email address",
+        "account": "Account",
+        "accountComingSoon": "Malapit na"
+    },
+    "account": {
+        "title": "Patreon Account",
+        "description": "Isalin ang sarili mong mga mensahe sa ibang wika bago mo ipadala ang mga ito sa chat.",
+        "provider": "Patreon",
+        "loading": "Nilo-load ang impormasyon ng membership…",
+        "signedOut": "Hindi nakakonekta ang Patreon account mo",
+        "active": "Walang limitasyon sa pagsasalin ng mga mensahe mo",
+        "patreonMember": "Miyembro sa Patreon",
+        "inactive": "Walang aktibong membership",
+        "wrongTier": "Hindi kasama ang Chatslator sa tier mo",
+        "unlockHint": "Sumali sa tier na kasama ang Chatslator, pagkatapos ay i-refresh ang status mo sa ibaba.",
+        "connect": "Mag-log in gamit ang Patreon",
+        "connecting": "Kumokonekta…",
+        "verify": "I-refresh ang status",
+        "verifyCooldown": "Mag-refresh pagkalipas ng $1 s",
+        "checking": "Sinusuri ang status…",
+        "checkResult": {
+            "active": "Aktibo ang membership mo. Maaari mong isalin ang mga mensahe mo bago ipadala sa chat.",
+            "inactive": "Walang nakitang aktibong membership. Kung kakasuporta mo lang sa Patreon, maghintay ng isang minuto at subukan ulit.",
+            "wrongTier": "Hindi kasama ang Chatslator sa tier mo sa Patreon. Kung kakalipat mo lang ng tier, maghintay ng isang minuto at subukan ulit.",
+            "signedOut": "Hindi nakakonekta ang Patreon account mo. Ikonekta ulit ito para masuri ang membership mo."
+        },
+        "disconnect": "Idiskonekta ang account",
+        "viewTiers": "Tingnan ang mga tier sa Patreon",
+        "unconfigured": "Hindi available ang pag-log in sa Patreon sa build na ito.",
+        "oauth": "Hindi natapos ang pag-log in sa Patreon. Subukan ulit.",
+        "unavailable": "Hindi makakonekta sa Patreon o ma-update ang account mo. Subukan ulit.",
+        "verifyFailed": "Hindi na-update ang status ng membership mo. Makikita sa itaas ang huling na-save na status."
     },
     "settings": {
+        "categories": {
+            "label": "Mga kategorya ng setting",
+            "appearance": "Hitsura",
+            "filters": "Mga filter",
+            "preferences": "Mga kagustuhan"
+        },
+        "scope": {
+            "label": "Ine-edit ang mga setting para sa",
+            "all": "Lahat ng platform",
+            "copy": "Kapag pinili ang Lahat ng platform, kokopyahin ang mga setting ng $1 sa lahat ng iba pang platform."
+        },
         "otherPreferences": "Iba pang mga kagustuhan",
+        "draft": {
+            "title": "Isalin bago ipadala",
+            "description": "Isalin ang sarili mong mga mensahe sa chat sa YouTube, Twitch, Kick, at Holodex.",
+            "allowance": "Pinagsasaluhan ng button at shortcut ang $1 libreng paggamit bawat araw. Walang limitasyon para sa mga nasa kwalipikadong tier ng Patreon.",
+            "button": "Ipakita ang button na Isalin",
+            "buttonDescription": "Gumagana ang shortcut kahit nakatago ang icon.",
+            "shortcut": "Shortcut sa pagsasalin",
+            "changeAction": "Baguhin",
+            "changeShortcut": "Baguhin ang shortcut sa pagsasalin ($1)",
+            "recordShortcut": "Pindutin ang bagong shortcut",
+            "shortcutHelp": "Pindutin ang Ctrl, Alt, o Meta kasama ng titik, numero, Enter, Space, o function key. Pindutin ang Esc para kanselahin.",
+            "invalidShortcut": "Hindi magagamit ang kombinasyong ito. Subukan ang iba.",
+            "saveShortcut": "I-save ang shortcut",
+            "cancelEdit": "Kanselahin",
+            "resetShortcut": "Ibalik ang shortcut sa $1"
+        },
         "eyebrow": "Mga Setting",
         "title": "Mga setting ng Chatslator",
-        "description": "Lahat ng ginagawa ng extension, nasa iisang lugar. Gamitin ang parehong configuration sa bawat platform, o i-customize nang magkahiwalay ang YouTube, Twitch, at Kick.",
+        "description": "I-customize ang pagsasalin ng chat sa YouTube, Twitch, Kick, at Holodex.",
         "interface": {
-            "title": "Wika ng interface",
-            "description": "Ang wika ng sariling screens ng Chatslator. Ang wika kung saan isasalin ang chat ay itinatakda sa ibaba.",
-            "label": "Wika",
+            "title": "Wika",
             "auto": "Itugma sa wika ng browser",
-            "autoHint": "Naka-set ang browser mo sa $1.",
-            "contributeHint": "Wala ba ang wika mo, o may nakita kang mali?",
             "contribute": "Tumulong sa pagsasalin"
         },
         "sync": {
             "title": "I-sync ang settings sa lahat ng platform",
-            "on": "Iisang configuration ang ginagamit ng YouTube, Twitch, at Kick.",
-            "off": "Magkahiwalay na kino-configure ang bawat platform. Kapag in-on ito, kokopyahin ang settings ng $1 sa dalawa pang platform."
+            "on": "Iisang configuration ang ginagamit ng lahat ng platform.",
+            "off": "Magkahiwalay na kino-configure ang bawat platform. Kapag in-on ito, kokopyahin ang mga setting ng $1 sa lahat ng iba pang platform."
         },
         "platformOn": "Naka-on ang pagsasalin",
         "platformOff": "Naka-off ang pagsasalin",
         "translation": {
+            "target": "Isalin ang chat sa",
+            "source": "Pinagmulang wika",
             "title": "Pagsasalin",
             "descriptionAll": "Ang ginagawa ng Chatslator sa bawat platform.",
             "descriptionOne": "Ang ginagawa ng Chatslator sa $1."
@@ -200,6 +260,13 @@
             "n": "Sumali sa $1 taong tumutulong panatilihing libre ang Chatslator para sa lahat."
         }
     },
+    "troubleshooting": {
+        "eyebrow": "Sentro ng tulong",
+        "title": "Pag-aayos ng problema",
+        "description": "Direktang kinukuha sa repository ang mga solusyon sa pinakakaraniwang problema. Kung wala rito ang problema mo, makipag-ugnayan sa amin at idaragdag namin ito.",
+        "loading": "Nilo-load ang gabay sa pag-aayos ng problema…",
+        "error": "Hindi ma-load ang gabay sa pag-aayos ng problema. Suriin ang koneksyon mo at i-reload ang page."
+    },
     "support": {
         "title": "Suportahan ang Chatslator",
         "body": "Salamat sa paggamit ng Chatslator. Kung nakatulong ito para mas madali mong masundan ang mga stream, pag-isipang suportahan ang patuloy nitong development at tumulong na mapanatiling buhay ang proyekto.",
@@ -209,6 +276,11 @@
         "kofiNote": "Isang beses o buwanan"
     },
     "content": {
-        "translatedFrom": "Isinalin mula sa $1"
+        "translatedFrom": "Isinalin mula sa $1",
+        "translateDraft": "Isalin ang mensahe mo",
+        "translateDraftRemaining": "Natitirang libreng paggamit ngayong araw ($1 sa $2)",
+        "translateDraftLimitReached": "Nagamit mo na ang lahat ng $1 libreng pagsasalin para sa mga mensahe mo ngayong araw. Magre-reset ang limitasyon sa hatinggabi ayon sa lokal mong oras.",
+        "translateDraftLimitAction": "Buksan ang Account sa Chatslator.",
+        "translateDraftShortcut": "Chatslator · Isalin ang mensahe mo ($1)\nItago ang button na ito sa Mga Setting → Mga kagustuhan."
     }
 }

@@ -7,7 +7,7 @@
         "settingDescription": "Buka tab dengan nota keluaran apabila Chatslator dikemas kini.",
         "noNotes": "Tiada nota keluaran untuk versi ini."
     },
-    "extensionDescription": "Menterjemah mesej sembang langsung dalam masa nyata di platform penstriman popular seperti YouTube, Twitch dan Kick.",
+    "extensionDescription": "Menterjemah mesej sembang langsung dalam masa nyata di platform penstriman popular seperti YouTube, Twitch, Kick dan Holodex.",
     "common": {
         "search": "Cari",
         "noResults": "Tiada item ditemui.",
@@ -28,7 +28,7 @@
         "tip": "Tip",
         "dismissNotification": "Tutup pemberitahuan",
         "unsupportedTitle": "Halaman ini tidak disokong",
-        "unsupportedBody": "Chatslator berfungsi di YouTube, Twitch dan Kick.",
+        "unsupportedBody": "Chatslator berfungsi di YouTube, Twitch, Kick dan Holodex.",
         "supportCard": {
             "title": "Sokong pembangunan",
             "body": "Saya membangun dan menyelenggara ini pada masa lapang saya. Jika ia telah membantu anda, saya amat menghargai jika anda sudi mempertimbangkan untuk menyokong pembangunan berterusannya dengan sedikit sumbangan.",
@@ -44,36 +44,96 @@
         "settingsHint": "Semua tetapan, mengikut platform",
         "supporters": "Penyokong",
         "supportersHint": "Orang di sebaliknya",
+        "troubleshooting": "Penyelesaian masalah",
+        "troubleshootingHint": "Masalah lazim dan cara mengatasinya",
         "changelog": "Log perubahan",
         "changelogHint": "Apa yang baharu",
         "extensions": "Sambungan lain",
         "extensionsHint": "Daripada pembangun yang sama",
         "feedback": "Hantar maklum balas",
         "copyEmail": "Salin alamat e-mel",
-        "madeWith": "Dihasilkan dengan ❤️ di Filipina"
+        "madeWith": "Dihasilkan dengan ❤️ di Filipina",
+        "emailCopied": "Alamat e-mel disalin",
+        "copyEmailFailed": "Alamat e-mel tidak dapat disalin",
+        "account": "Akaun",
+        "accountComingSoon": "Akan datang"
+    },
+    "account": {
+        "title": "Akaun Patreon",
+        "description": "Terjemahkan mesej sembang anda sendiri ke bahasa lain sebelum menghantarnya.",
+        "provider": "Patreon",
+        "loading": "Memuatkan maklumat keahlian…",
+        "signedOut": "Akaun Patreon tidak dipautkan",
+        "active": "Terjemahan tanpa had untuk mesej anda",
+        "patreonMember": "Ahli Patreon",
+        "inactive": "Tiada keahlian aktif",
+        "wrongTier": "Peringkat keahlian ini tidak merangkumi akses kepada Chatslator",
+        "unlockHint": "Sertai peringkat keahlian yang merangkumi Chatslator, kemudian muat semula status anda di bawah.",
+        "connect": "Log masuk dengan Patreon",
+        "connecting": "Sedang menyambung…",
+        "verify": "Muat semula status",
+        "verifyCooldown": "Muat semula dalam $1 s",
+        "checking": "Sedang menyemak…",
+        "checkResult": {
+            "active": "Keahlian anda aktif. Anda boleh menterjemah mesej sembang anda sebelum menghantarnya.",
+            "inactive": "Tiada keahlian aktif ditemui. Jika anda baru mula menyokong di Patreon, tunggu seminit dan cuba lagi.",
+            "wrongTier": "Peringkat keahlian Patreon anda tidak termasuk akses kepada Chatslator. Jika anda baru menukar peringkat keahlian, tunggu seminit dan cuba lagi.",
+            "signedOut": "Akaun Patreon anda tidak dipautkan. Pautkan semula untuk menyemak keahlian anda."
+        },
+        "disconnect": "Nyahpaut akaun",
+        "viewTiers": "Lihat peringkat keahlian Patreon",
+        "unconfigured": "Log masuk dengan Patreon tidak tersedia dalam binaan ini.",
+        "oauth": "Log masuk dengan Patreon tidak selesai. Cuba lagi.",
+        "unavailable": "Patreon tidak dapat dihubungi atau akaun anda tidak dapat dikemas kini. Cuba lagi.",
+        "verifyFailed": "Keahlian anda tidak dapat dikemas kini. Status terakhir yang disimpan dipaparkan di atas."
     },
     "settings": {
+        "categories": {
+            "label": "Kategori tetapan",
+            "appearance": "Penampilan",
+            "filters": "Penapis",
+            "preferences": "Keutamaan"
+        },
+        "scope": {
+            "label": "Mengedit tetapan untuk",
+            "all": "Semua platform",
+            "copy": "Memilih Semua platform akan menyalin tetapan $1 ke semua platform lain."
+        },
         "otherPreferences": "Keutamaan lain",
+        "draft": {
+            "title": "Terjemah sebelum menghantar",
+            "description": "Terjemahkan mesej sembang anda sendiri di YouTube, Twitch, Kick dan Holodex.",
+            "allowance": "Butang dan pintasan berkongsi $1 penggunaan percuma sehari. Ahli Patreon yang layak boleh menggunakannya tanpa had.",
+            "button": "Papar butang Terjemah",
+            "buttonDescription": "Pintasan papan kekunci berfungsi apabila ikon disembunyikan.",
+            "shortcut": "Pintasan terjemahan",
+            "changeAction": "Tukar",
+            "changeShortcut": "Tukar pintasan terjemahan ($1)",
+            "recordShortcut": "Tekan pintasan baharu",
+            "shortcutHelp": "Gunakan Ctrl, Alt atau Meta bersama huruf, nombor, Enter, Space atau kekunci fungsi. Tekan Esc untuk membatalkan.",
+            "invalidShortcut": "Gabungan kekunci ini tidak boleh digunakan. Cuba gabungan lain.",
+            "saveShortcut": "Simpan pintasan",
+            "cancelEdit": "Batal",
+            "resetShortcut": "Tetapkan semula pintasan kepada $1"
+        },
         "eyebrow": "Tetapan",
         "title": "Tetapan Chatslator",
-        "description": "Semua yang dilakukan oleh sambungan ini, di satu tempat. Gunakan konfigurasi yang sama pada setiap platform, atau sesuaikan YouTube, Twitch dan Kick secara berasingan.",
+        "description": "Sesuaikan terjemahan sembang untuk YouTube, Twitch, Kick dan Holodex.",
         "interface": {
-            "title": "Bahasa antara muka",
-            "description": "Bahasa untuk skrin Chatslator sendiri. Bahasa yang digunakan untuk menterjemah sembang ditetapkan di bawah.",
-            "label": "Bahasa",
+            "title": "Bahasa",
             "auto": "Ikut bahasa penyemak imbas",
-            "autoHint": "Penyemak imbas anda ditetapkan kepada $1.",
-            "contributeHint": "Bahasa anda tiada, atau anda menemui kesilapan dalam salah satu terjemahan?",
             "contribute": "Bantu menterjemah"
         },
         "sync": {
             "title": "Segerakkan tetapan merentas platform",
-            "on": "YouTube, Twitch dan Kick berkongsi satu konfigurasi.",
-            "off": "Setiap platform dikonfigurasikan secara berasingan. Menghidupkan ini akan menyalin tetapan $1 ke dua platform yang lain."
+            "on": "Semua platform berkongsi satu konfigurasi.",
+            "off": "Setiap platform dikonfigurasikan secara berasingan. Menghidupkan ini akan menyalin tetapan $1 ke semua platform lain."
         },
         "platformOn": "Terjemahan dihidupkan",
         "platformOff": "Terjemahan dimatikan",
         "translation": {
+            "target": "Terjemahkan sembang ke",
+            "source": "Bahasa sumber",
             "title": "Terjemahan",
             "descriptionAll": "Apa yang dilakukan oleh Chatslator pada setiap platform.",
             "descriptionOne": "Apa yang dilakukan oleh Chatslator pada $1."
@@ -200,6 +260,13 @@
             "n": "Sertai $1 orang yang membantu memastikan Chatslator kekal percuma untuk semua."
         }
     },
+    "troubleshooting": {
+        "eyebrow": "Pusat bantuan",
+        "title": "Penyelesaian masalah",
+        "description": "Penyelesaian untuk masalah yang paling kerap dihadapi diambil terus daripada repositori. Jika masalah anda tiada di sini, hubungi kami dan kami akan menambahkannya.",
+        "loading": "Memuatkan panduan penyelesaian masalah…",
+        "error": "Panduan penyelesaian masalah tidak dapat dimuatkan. Semak sambungan internet anda dan muat semula halaman."
+    },
     "support": {
         "title": "Sokong Chatslator",
         "body": "Terima kasih kerana menggunakan Chatslator. Jika ia memudahkan anda mengikuti siaran langsung, pertimbangkan untuk menyokong pembangunan berterusannya dan membantu memastikan projek ini terus hidup.",
@@ -209,6 +276,11 @@
         "kofiNote": "Sekali sahaja atau bulanan"
     },
     "content": {
-        "translatedFrom": "Diterjemah daripada $1"
+        "translatedFrom": "Diterjemah daripada $1",
+        "translateDraft": "Terjemah mesej anda",
+        "translateDraftRemaining": "Baki penggunaan percuma hari ini ($1 daripada $2)",
+        "translateDraftLimitReached": "Anda telah menggunakan semua $1 terjemahan percuma untuk mesej anda hari ini. Had percuma ditetapkan semula pada tengah malam waktu tempatan.",
+        "translateDraftLimitAction": "Buka panel akaun Chatslator.",
+        "translateDraftShortcut": "Chatslator · Terjemah mesej anda ($1)\nSembunyikan butang ini di Tetapan → Keutamaan."
     }
 }

@@ -5,9 +5,10 @@
         "description": "Chatslator 已更新。以下是新内容。",
         "settingTitle": "更新后显示“新功能”",
         "settingDescription": "Chatslator 更新时打开一个包含版本说明的选项卡。",
+        "loading": "正在加载版本说明…",
         "noNotes": "此版本没有可用的版本说明。"
     },
-    "extensionDescription": "在 YouTube、Twitch 和 Kick 等热门直播平台上实时翻译聊天消息。",
+    "extensionDescription": "在 YouTube、Twitch、Kick 和 Holodex 等热门直播平台上实时翻译聊天消息。",
     "common": {
         "search": "搜索",
         "noResults": "未找到任何内容。",
@@ -28,7 +29,7 @@
         "tip": "提示",
         "dismissNotification": "关闭通知",
         "unsupportedTitle": "此页面不受支持",
-        "unsupportedBody": "Chatslator 支持 YouTube、Twitch 和 Kick。",
+        "unsupportedBody": "Chatslator 支持 YouTube、Twitch、Kick 和 Holodex。",
         "supportCard": {
             "title": "支持开发",
             "body": "我在业余时间开发和维护这个项目。如果它对你有帮助，我将非常感谢你考虑通过小额捐赠支持它的持续开发。",
@@ -52,30 +53,88 @@
         "extensionsHint": "来自同一位开发者",
         "feedback": "发送反馈",
         "copyEmail": "复制邮箱地址",
-        "madeWith": "在菲律宾用 ❤️ 制作"
+        "madeWith": "在菲律宾用 ❤️ 制作",
+        "emailCopied": "已复制邮箱地址",
+        "copyEmailFailed": "无法复制邮箱地址",
+        "account": "账户",
+        "accountComingSoon": "即将推出"
+    },
+    "account": {
+        "title": "Patreon 账户",
+        "description": "在发送前将自己的聊天消息翻译成其他语言。",
+        "provider": "Patreon",
+        "loading": "正在加载会员状态…",
+        "signedOut": "未连接 Patreon",
+        "active": "可不限次数地翻译自己的消息",
+        "patreonMember": "Patreon 会员",
+        "inactive": "没有有效的会员资格",
+        "wrongTier": "此会员档位不包含 Chatslator 权益",
+        "unlockHint": "加入包含 Chatslator 权益的会员档位，然后在下方刷新状态。",
+        "connect": "使用 Patreon 登录",
+        "connecting": "正在连接…",
+        "verify": "刷新状态",
+        "verifyCooldown": "$1 秒后可刷新",
+        "checking": "正在检查…",
+        "checkResult": {
+            "active": "你的会员资格有效。你可以在发送前翻译自己的聊天消息。",
+            "inactive": "未找到有效的会员资格。如果你刚成为赞助者，请稍等片刻再试。",
+            "wrongTier": "你的 Patreon 会员档位不包含 Chatslator 权益。如果你刚更换了档位，请稍等片刻再试。",
+            "signedOut": "Patreon 已断开连接。请重新连接以检查会员状态。"
+        },
+        "disconnect": "断开连接",
+        "viewTiers": "查看 Patreon 会员档位",
+        "unconfigured": "此版本无法使用 Patreon 登录。",
+        "oauth": "Patreon 登录未完成。请重试。",
+        "unavailable": "无法连接 Patreon 或更新你的账户。请重试。",
+        "verifyFailed": "无法刷新会员状态。上方显示的是已保存的状态。"
     },
     "settings": {
+        "categories": {
+            "label": "设置分类",
+            "appearance": "外观",
+            "filters": "过滤规则",
+            "preferences": "偏好设置"
+        },
+        "scope": {
+            "label": "设置适用范围",
+            "all": "所有平台",
+            "copy": "选择“所有平台”会将 $1 的设置复制到其他所有平台。"
+        },
         "otherPreferences": "其他偏好",
+        "draft": {
+            "title": "发送前翻译",
+            "description": "翻译你在 YouTube、Twitch、Kick 和 Holodex 上发送的聊天消息。",
+            "allowance": "翻译按钮和快捷键每天共用 $1 次免费翻译额度。符合条件的 Patreon 会员可不限次数使用。",
+            "button": "显示翻译按钮",
+            "buttonDescription": "隐藏按钮后仍可使用键盘快捷键。",
+            "shortcut": "翻译快捷键",
+            "changeAction": "更改",
+            "changeShortcut": "更改翻译快捷键（$1）",
+            "recordShortcut": "按下新的快捷键",
+            "shortcutHelp": "使用 Ctrl、Alt 或 Meta 搭配字母键、数字键、回车键、空格键或功能键。按 Esc 取消。",
+            "invalidShortcut": "无法使用此组合键。请尝试其他组合。",
+            "saveShortcut": "保存快捷键",
+            "cancelEdit": "取消",
+            "resetShortcut": "将快捷键重置为 $1"
+        },
         "eyebrow": "设置",
         "title": "Chatslator 设置",
-        "description": "扩展的所有功能，集中在一处。可以在所有平台使用同一套配置，也可以分别自定义 YouTube、Twitch 和 Kick。",
+        "description": "自定义 YouTube、Twitch、Kick 和 Holodex 上的聊天翻译。",
         "interface": {
             "title": "界面语言",
-            "description": "Chatslator 自身界面的语言。聊天内容翻译成什么语言在下方设置。",
-            "label": "语言",
             "auto": "跟随浏览器语言",
-            "autoHint": "你的浏览器语言设置为 $1。",
-            "contributeHint": "缺少你的语言，或者发现翻译有误？",
             "contribute": "帮助翻译"
         },
         "sync": {
             "title": "跨平台同步设置",
-            "on": "YouTube、Twitch 和 Kick 共享同一套配置。",
-            "off": "每个平台单独配置。开启后会将 $1 的设置复制到另外两个平台。"
+            "on": "所有平台共享同一套配置。",
+            "off": "每个平台单独配置。开启后会将 $1 的设置复制到其他所有平台。"
         },
         "platformOn": "翻译已开启",
         "platformOff": "翻译已关闭",
         "translation": {
+            "target": "将聊天消息翻译成",
+            "source": "源语言",
             "title": "翻译",
             "descriptionAll": "Chatslator 在每个平台上的行为。",
             "descriptionOne": "Chatslator 在 $1 上的行为。"
@@ -218,6 +277,11 @@
         "kofiNote": "一次性或每月"
     },
     "content": {
-        "translatedFrom": "翻译自 $1"
+        "translatedFrom": "翻译自 $1",
+        "translateDraft": "翻译你的消息",
+        "translateDraftRemaining": "今日剩余免费翻译次数（$1/$2）",
+        "translateDraftLimitReached": "你已用完今天翻译自己消息的 $1 次免费额度。免费额度将在当地时间午夜重置。",
+        "translateDraftLimitAction": "打开 Chatslator 的账户页面。",
+        "translateDraftShortcut": "Chatslator · 翻译你的消息（$1）\n可在“设置 → 偏好设置”中隐藏此按钮。"
     }
 }

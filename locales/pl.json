@@ -7,7 +7,7 @@
         "settingDescription": "Otwórz kartę z listą zmian po aktualizacji Chatslator.",
         "noNotes": "Brak listy zmian dla tej wersji."
     },
-    "extensionDescription": "Tłumaczy wiadomości z czatu na żywo w czasie rzeczywistym na popularnych platformach streamingowych, takich jak YouTube, Twitch i Kick.",
+    "extensionDescription": "Tłumaczy wiadomości z czatu na żywo w czasie rzeczywistym na popularnych platformach, takich jak YouTube, Twitch, Kick i Holodex.",
     "common": {
         "search": "Szukaj",
         "noResults": "Nie znaleziono żadnych wyników.",
@@ -28,7 +28,7 @@
         "tip": "Porada",
         "dismissNotification": "Zamknij powiadomienie",
         "unsupportedTitle": "Ta strona nie jest obsługiwana",
-        "unsupportedBody": "Chatslator działa na YouTube, Twitchu i Kicku.",
+        "unsupportedBody": "Chatslator działa na YouTube, Twitchu, Kicku i Holodexie.",
         "supportCard": {
             "title": "Wesprzyj rozwój",
             "body": "Tworzę i utrzymuję to narzędzie w wolnym czasie. Jeśli okazało się pomocne, byłbym wdzięczny, gdybyś rozważył wsparcie dalszego rozwoju poprzez niewielką darowiznę.",
@@ -52,30 +52,88 @@
         "extensionsHint": "Od tego samego twórcy",
         "feedback": "Wyślij opinię",
         "copyEmail": "Skopiuj adres e-mail",
-        "madeWith": "Stworzony z ❤️ na Filipinach"
+        "madeWith": "Stworzony z ❤️ na Filipinach",
+        "emailCopied": "Skopiowano adres e-mail",
+        "copyEmailFailed": "Nie udało się skopiować adresu e-mail",
+        "account": "Konto",
+        "accountComingSoon": "Wkrótce"
+    },
+    "account": {
+        "title": "Konto Patreon",
+        "description": "Tłumacz własne wiadomości na inny język, zanim wyślesz je na czacie.",
+        "provider": "Patreon",
+        "loading": "Wczytywanie informacji o członkostwie…",
+        "signedOut": "Konto Patreon jest odłączone",
+        "active": "Tłumaczenie własnych wiadomości bez limitu",
+        "patreonMember": "Członkostwo na Patreonie",
+        "inactive": "Brak aktywnego członkostwa",
+        "wrongTier": "Ten próg wsparcia nie obejmuje dostępu do Chatslatora",
+        "unlockHint": "Wybierz próg wsparcia, który obejmuje dostęp do Chatslatora, a następnie odśwież status poniżej.",
+        "connect": "Zaloguj się przez Patreon",
+        "connecting": "Łączenie…",
+        "verify": "Odśwież status",
+        "verifyCooldown": "Odśwież za $1 s",
+        "checking": "Sprawdzanie…",
+        "checkResult": {
+            "active": "Twoje członkostwo jest aktywne. Możesz tłumaczyć wiadomości przed wysłaniem ich na czacie.",
+            "inactive": "Nie znaleziono aktywnego członkostwa. Jeśli zostało wykupione przed chwilą, odczekaj minutę i spróbuj ponownie.",
+            "wrongTier": "Twój próg wsparcia na Patreonie nie obejmuje dostępu do Chatslatora. Jeśli zmiana progu nastąpiła przed chwilą, odczekaj minutę i spróbuj ponownie.",
+            "signedOut": "Konto Patreon jest odłączone. Połącz je ponownie, aby sprawdzić członkostwo."
+        },
+        "disconnect": "Odłącz konto",
+        "viewTiers": "Zobacz progi wsparcia na Patreonie",
+        "unconfigured": "Logowanie przez Patreon jest niedostępne w tej kompilacji.",
+        "oauth": "Nie udało się dokończyć logowania przez Patreon. Spróbuj ponownie.",
+        "unavailable": "Nie udało się połączyć z Patreonem lub zaktualizować konta. Spróbuj ponownie.",
+        "verifyFailed": "Nie udało się zaktualizować stanu członkostwa. Powyżej jest widoczny ostatni zapisany stan."
     },
     "settings": {
+        "categories": {
+            "label": "Kategorie ustawień",
+            "appearance": "Wygląd",
+            "filters": "Filtry",
+            "preferences": "Preferencje"
+        },
+        "scope": {
+            "label": "Edytujesz ustawienia dla",
+            "all": "Wszystkie platformy",
+            "copy": "Wybranie opcji Wszystkie platformy kopiuje ustawienia platformy $1 na wszystkie pozostałe platformy."
+        },
         "otherPreferences": "Pozostałe preferencje",
+        "draft": {
+            "title": "Przetłumacz przed wysłaniem",
+            "description": "Tłumacz własne wiadomości na czacie w serwisach YouTube, Twitch, Kick i Holodex.",
+            "allowance": "Przycisk i skrót klawiaturowy mają wspólny dzienny limit bezpłatnych użyć ($1). Osoby wspierające projekt na odpowiednim progu w serwisie Patreon mogą korzystać z tej funkcji bez limitu.",
+            "button": "Pokaż przycisk tłumaczenia",
+            "buttonDescription": "Skrót klawiaturowy działa przy ukrytej ikonie.",
+            "shortcut": "Skrót do tłumaczenia",
+            "changeAction": "Zmień",
+            "changeShortcut": "Zmień skrót do tłumaczenia ($1)",
+            "recordShortcut": "Naciśnij nową kombinację klawiszy",
+            "shortcutHelp": "Użyj Ctrl, Alt lub Meta razem z literą, cyfrą, Enterem, spacją lub klawiszem funkcyjnym. Naciśnij Esc, aby anulować.",
+            "invalidShortcut": "Tej kombinacji klawiszy nie można użyć. Wypróbuj inną.",
+            "saveShortcut": "Zapisz skrót",
+            "cancelEdit": "Anuluj",
+            "resetShortcut": "Przywróć skrót $1"
+        },
         "eyebrow": "Ustawienia",
         "title": "Ustawienia Chatslatora",
-        "description": "Wszystkie funkcje rozszerzenia w jednym miejscu. Zachowaj tę samą konfigurację na wszystkich platformach lub dostosuj YouTube, Twitch i Kick niezależnie.",
+        "description": "Dostosuj tłumaczenie czatu na YouTube, Twitchu, Kicku i Holodexie.",
         "interface": {
-            "title": "Język interfejsu",
-            "description": "Język ekranów samego Chatslatora. Język, na który tłumaczony jest czat, ustawia się poniżej.",
-            "label": "Język",
+            "title": "Język",
             "auto": "Dopasuj do języka przeglądarki",
-            "autoHint": "Twoja przeglądarka jest ustawiona na $1.",
-            "contributeHint": "Brakuje Twojego języka lub znalazłeś błąd w jednym z nich?",
             "contribute": "Pomóż w tłumaczeniu"
         },
         "sync": {
             "title": "Synchronizacja ustawień między platformami",
-            "on": "YouTube, Twitch i Kick korzystają z jednej wspólnej konfiguracji.",
-            "off": "Każda platforma jest konfigurowana osobno. Włączenie tej opcji powoduje skopiowanie ustawień z platformy $1 na pozostałe dwie."
+            "on": "Wszystkie platformy korzystają z jednej wspólnej konfiguracji.",
+            "off": "Każda platforma jest konfigurowana osobno. Włączenie tej opcji kopiuje ustawienia platformy $1 na wszystkie pozostałe platformy."
         },
         "platformOn": "Tłumaczenie włączone",
         "platformOff": "Tłumaczenie wyłączone",
         "translation": {
+            "target": "Tłumacz czat na",
+            "source": "Język źródłowy",
             "title": "Tłumaczenie",
             "descriptionAll": "Jak działa Chatslator na każdej platformie.",
             "descriptionOne": "Jak działa Chatslator na $1."
@@ -142,7 +200,7 @@
         "autosave": "Zmiany są zapisywane automatycznie i mają zastosowanie do nowych wiadomości na czacie.",
         "resetAll": "Zresetuj wszystko",
         "resetOne": "Zresetuj $1",
-        "resetAllToast": "Zresetuj wszystkie platformy do ustawień domyślnych",
+        "resetAllToast": "Przywrócono ustawienia domyślne na wszystkich platformach",
         "resetOneToast": "Zresetuj $1"
     },
     "changelog": {
@@ -218,6 +276,11 @@
         "kofiNote": "Jednorazowa lub miesięczna"
     },
     "content": {
-        "translatedFrom": "Przetłumaczono z $1"
+        "translatedFrom": "Przetłumaczono z $1",
+        "translateDraft": "Przetłumacz wiadomość",
+        "translateDraftRemaining": "Pozostałe dziś bezpłatne użycia ($1 z $2)",
+        "translateDraftLimitReached": "Dzienny limit bezpłatnych tłumaczeń własnych wiadomości ($1) został wyczerpany. Limit odnowi się o północy czasu lokalnego.",
+        "translateDraftLimitAction": "Otwórz panel konta Chatslatora.",
+        "translateDraftShortcut": "Chatslator · Przetłumacz wiadomość ($1)\nUkryj ten przycisk w sekcji Ustawienia → Preferencje."
     }
 }
