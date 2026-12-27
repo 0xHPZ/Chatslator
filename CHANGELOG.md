@@ -4,6 +4,13 @@ All notable changes to Chatslator will be documented in this file.
 
 ---
 
+## [1.9.2] - 2026-12-27
+
+### Fixed
+- Fixed YouTube chat translations disappearing when messages update.
+
+---
+
 ## [1.9.1] - 2026-12-16
 
 ### Added
