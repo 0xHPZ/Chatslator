@@ -4,6 +4,14 @@ All notable changes to Chatslator will be documented in this file.
 
 ---
 
+## [1.10.0] - 2027-01-02
+
+### Added
+- Support for [HyperChat](https://livetl.app/hyperchat) on YouTube, including regular chat messages, Super Chats, membership milestones, and clicked donation popups with their replies.
+- Automatic switching when toggling HyperChat on or off with the **HC** button.
+
+---
+
 ## [1.9.2] - 2026-12-27
 
 ### Fixed
